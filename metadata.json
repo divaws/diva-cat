@@ -1,0 +1,6 @@
+{
+  "name": "Meridian CAT Studio",
+  "description": "Interactive Computer Assisted Test (CAT) exam builder and simulator powered by Gemini AI with custom section blueprints, live countdown timer, and detailed answer explanations.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
